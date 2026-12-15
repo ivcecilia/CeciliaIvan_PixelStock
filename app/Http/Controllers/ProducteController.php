@@ -2,7 +2,7 @@
 
 namespace App\Http\Controllers;
 
-use App\Enums\Plataforma;
+use App\Enum\Plataforma;
 use App\Models\Producte;
 use Illuminate\Http\Request;
 

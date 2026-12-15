@@ -4,6 +4,7 @@ namespace App\Models;
 
 use App\Enum\Plataforma;
 use Illuminate\Database\Eloquent\Model;
+use Illuminate\Database\Eloquent\Relations\BelongsTo;
 
 class Producte extends Model
 {
@@ -14,5 +15,9 @@ class Producte extends Model
     {
         return ['plataforma' =>
             Plataforma::class];
+    }
+    public function categoria(): BelongsTo
+    {
+        return $this->belongsTo(Categoria::class);
     }
 }
