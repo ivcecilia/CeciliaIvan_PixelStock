@@ -20,10 +20,10 @@ class ProducteFactory extends Factory
     public function definition(): array
     {
         return [
-            'sku'=>fake() ,
+            'sku'=>fake() ->unique(),
             'nom'=>  fake()->name(),
             'plataforma' => fake() ->randomElement(Plataforma::cases()),
-            'preu' =>fake(),
+            'preu' =>fake()->randomFloat(2,10,70),
             'categoria_id' => fake()
         ];
     }
