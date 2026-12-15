@@ -2,6 +2,8 @@
 
 namespace Database\Factories;
 
+use App\Enum\Plataforma;
+use App\Models\Categoria;
 use App\Models\Producte;
 use Illuminate\Database\Eloquent\Factories\Factory;
 
@@ -18,7 +20,11 @@ class ProducteFactory extends Factory
     public function definition(): array
     {
         return [
-            //
+            'sku'=>fake() ,
+            'nom'=>  fake()->name(),
+            'plataforma' => fake() ->randomElement(Plataforma::cases()),
+            'preu' =>fake(),
+            'categoria_id' => fake()
         ];
     }
 }
