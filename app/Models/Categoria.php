@@ -7,8 +7,7 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 class Categoria extends Model
 {
-    protected $table = 'categorias';
-
+    protected $table = 'categories';
     protected $fillable = ['nom'];
 
     public function productes(): HasMany
